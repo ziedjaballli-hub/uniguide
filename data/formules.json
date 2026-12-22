@@ -1,0 +1,65 @@
+{
+  "version": "2026.1",
+  "statut": "estimation pédagogique",
+  "note": "Coefficients à valider avec le guide d'orientation officiel de l'année.",
+  "series": {
+    "Mathématiques": {
+      "MG": 4,
+      "M": 2,
+      "SP": 1.5,
+      "SVT": 0.5,
+      "F": 1,
+      "ANG": 1
+    },
+    "Sciences Expérimentales": {
+      "MG": 4,
+      "M": 1,
+      "SP": 1.5,
+      "SVT": 1.5,
+      "F": 1,
+      "ANG": 1
+    },
+    "Sciences Techniques": {
+      "MG": 4,
+      "M": 1.5,
+      "SP": 1,
+      "TE": 1.5,
+      "F": 1,
+      "ANG": 1
+    },
+    "Sciences de l'Informatique": {
+      "MG": 4,
+      "M": 1.5,
+      "ALGO": 1.5,
+      "SP": 1,
+      "F": 1,
+      "ANG": 1
+    },
+    "Économie et Gestion": {
+      "MG": 4,
+      "ECO": 1.5,
+      "GES": 1.5,
+      "M": 0.5,
+      "HG": 0.5,
+      "F": 1,
+      "ANG": 1
+    },
+    "Lettres": {
+      "MG": 4,
+      "AR": 1.5,
+      "PH": 1.5,
+      "HG": 1,
+      "F": 1,
+      "ANG": 1
+    },
+    "Sport": {
+      "MG": 4,
+      "SB": 1.5,
+      "SP": 1,
+      "M": 0.5,
+      "EPS": 1,
+      "F": 1,
+      "ANG": 1
+    }
+  }
+}
